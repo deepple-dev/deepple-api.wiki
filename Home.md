@@ -2,6 +2,8 @@ Welcome to the atwoz_server wiki!
 
 <br>
 
+## Git
+
 ### Commit message prompt
 ```
 - Avoid overly verbose descriptions or unnecessary details
