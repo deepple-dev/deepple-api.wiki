@@ -20,6 +20,6 @@ Welcome to the atwoz_server wiki!
     - Use bullet points for multiple changes
     - Add blank line between subject and body
     ```
-4. Settings > Tools > Actions on Save 아래와 같이 설정
+4. [Settings > Tools > Actions on Save] 아래와 같이 설정
 
     <image src="https://github.com/user-attachments/assets/439b6226-a544-41d6-9612-4366c52095b4" width=600>
