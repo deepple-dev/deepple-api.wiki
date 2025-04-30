@@ -1,5 +1,3 @@
-## 코드 품질 관리를 위한 IntelliJ 세팅
-
 1. [Settings > Code Style > Scheme] Project로 설정 후 적용됐는지 확인
     
     <image src="https://github.com/user-attachments/assets/4d44add1-ef87-438a-a895-6772c7c21aab" width=700>
