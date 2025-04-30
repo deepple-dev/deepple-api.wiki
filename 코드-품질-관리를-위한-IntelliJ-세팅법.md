@@ -12,7 +12,7 @@
 
     <image src="https://github.com/user-attachments/assets/9d9b5fe2-80ee-4fab-8e9d-0151f8d1b1c4" height=700>
 
-5. Commit message prompt 아래와 같이 설정
+5. (선택) Commit message prompt 아래와 같이 설정
 
     ```
     - Avoid overly verbose descriptions or unnecessary details
