@@ -9,4 +9,4 @@
 5. (선택) 하위 이슈를 생성하거나 `Relationships`에서 연관된 이슈 연결  
 
 ## 관리
-- `atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인하세요.
+`atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인할 수 있습니다.
