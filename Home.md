@@ -1,4 +1,4 @@
-## 1. 코드 스타일 및 환경 설정
+## 1. 코드 스타일
 - [atwoz Java style guide](atwoz-Java-style-guide)
 - [IntelliJ 세팅](IntelliJ-세팅)
 
