@@ -2,4 +2,4 @@
 - [Java style guide](Java-style-guide)
 - [IntelliJ 설정](IntelliJ-설정)
 - [이슈 생성 및 관리 가이드](이슈-생성-및-관리-가이드)
-- [Pull request 가이드](Pull-request-가이드)
+- [Pull request 작성 및 리뷰 가이드](Pull-request-작성-및-리뷰-가이드)
