@@ -12,7 +12,7 @@
 
     <image src="https://github.com/user-attachments/assets/9d9b5fe2-80ee-4fab-8e9d-0151f8d1b1c4" height=700>
 
-5. (선택) `Prompt message generation` 아래와 같이 설정
+5. (선택) `Prompt for generation` 아래와 같이 설정하여 커밋 메시지 생성 프롬프트 설정
 
     ```
     - Answer in Korean
