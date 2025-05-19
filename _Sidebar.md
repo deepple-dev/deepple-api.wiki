@@ -1,5 +1,5 @@
 - [Home](Home)
-- [atwoz Java style guide](atwoz-Java-style-guide)
+- [Java style guide](Java-style-guide)
 - [IntelliJ 세팅](IntelliJ-세팅)
 - [이슈 생성 및 관리 가이드](이슈-생성-및-관리-가이드)
 - [Pull request 가이드](Pull-request-가이드)
