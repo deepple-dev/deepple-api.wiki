@@ -1,3 +1,4 @@
+## 생성
 1. 생성할 이슈 유형에 맞는 템플릿 선택  
 ![image](https://github.com/user-attachments/assets/04c6fe0f-28f2-49cc-8875-0d526c2bf12c)
 2. 선택한 템플릿에 따라 제목과 내용 작성  
@@ -7,4 +8,5 @@
 ![image](https://github.com/user-attachments/assets/7f20c4a3-0d85-4e4e-8951-c47d7d79ada1)
 5. (선택) 하위 이슈를 생성하거나 `Relationships`에서 연관된 이슈 연결  
 
-> **Tip**: `atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인하세요.
+## 관리
+- `atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인하세요.
