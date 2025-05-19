@@ -15,9 +15,9 @@
 5. (선택) Commit message prompt 아래와 같이 설정
 
     ```
+    - Answer in Korean
     - Avoid overly verbose descriptions or unnecessary details
     - Keep message as short as possible
-    - Answer in Korean
     - Use Conventional Commit format
     - Use bullet points for multiple changes
     - Add blank line between subject and body
