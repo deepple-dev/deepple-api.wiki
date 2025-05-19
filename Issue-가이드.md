@@ -9,4 +9,7 @@
 5. (선택) 하위 이슈를 생성하거나 `Relationships`에서 연관된 이슈 연결  
 
 ## 관리
-`atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인할 수 있습니다.
+> **Tip**: `atwoz dev project` 보드에서 atwoz 개발 팀의 모든 이슈를 한눈에 확인할 수 있습니다.
+- 작업 시작 시 `Status`를 `In Progress`로 설정하세요.
+- PR을 머지하거나 닫으면 연결된 이슈는 자동으로 `Close`되고, `Status`는 `Done`으로 변경됩니다.
+- `Done` 상태로 7일 이상 유지된 이슈는 보드에서 자동으로 사라집니다.
