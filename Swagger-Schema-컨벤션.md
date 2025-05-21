@@ -104,3 +104,64 @@ public record InterviewQuestionSearchCondition(
 <img width="556" alt="스크린샷 2025-05-21 오후 5 44 21" src="https://github.com/user-attachments/assets/79b9e463-3f60-4c86-adc8-23f17ae5d266" />
 
 <img width="477" alt="스크린샷 2025-05-21 오후 5 44 56" src="https://github.com/user-attachments/assets/63e75e1b-f878-409a-9468-1c46eb40055b" />
+
+## Controller
+
+1. `Controller` 상단에 `io.swagger.v3.oas.annotations.tags.Tag` 어노테이션 추가
+2. Tag의 name으로 `Figma에서 사용되는 용어`를 사용하여 Controller 설명 작성
+3. `Controller method` 상단에 `io.swagger.v3.oas.annotations.Operation` 어노테이션 추가
+4. Operation의 summary으로 `Figma에서 사용되는 용어`를 사용하여 Controller 설명 작성
+
+```java
+## 예시
+
+@Tag(name = "어드민 인터뷰 질문 관리 API")
+@RestController
+@RequiredArgsConstructor
+@RequestMapping("/admin/interview/question")
+public class AdminInterviewQuestionController {
+    private final InterviewQuestionService interviewQuestionService;
+    private final AdminInterviewQuestionQueryRepository adminInterviewQuestionQueryRepository;
+
+    @Operation(summary = "어드민 인터뷰 질문 생성 API")
+    @PostMapping
+    public ResponseEntity<BaseResponse<Void>> createQuestion(
+        @Valid @RequestBody InterviewQuestionSaveRequest request
+    ) {
+        interviewQuestionService.createQuestion(request);
+        return ResponseEntity.ok(BaseResponse.from(StatusType.OK));
+    }
+
+    @Operation(summary = "어드민 인터뷰 질문 수정 API")
+    @PatchMapping("/{id}")
+    public ResponseEntity<BaseResponse<Void>> updateQuestion(
+        @PathVariable Long id,
+        @Valid @RequestBody InterviewQuestionSaveRequest request
+    ) {
+        interviewQuestionService.updateQuestion(id, request);
+        return ResponseEntity.ok(BaseResponse.from(StatusType.OK));
+    }
+
+    @Operation(summary = "어드민 인터뷰 목록 조회 API")
+    @GetMapping
+    public ResponseEntity<BaseResponse<Page<AdminInterviewQuestionView>>> getQuestionPage(
+        @PageableDefault(size = 100) Pageable pageable
+    ) {
+        Page<AdminInterviewQuestionView> views = adminInterviewQuestionQueryRepository.findAdminInterviewQuestionPage(
+            pageable);
+        return ResponseEntity.ok(BaseResponse.of(StatusType.OK, views));
+    }
+
+    @Operation(summary = "어드민 인터뷰 상세 조회 API")
+    @GetMapping("/{id}")
+    public ResponseEntity<BaseResponse<AdminInterviewQuestionView>> getQuestionById(
+        @PathVariable Long id
+    ) {
+        AdminInterviewQuestionView view = adminInterviewQuestionQueryRepository.findAdminInterviewQuestionById(id)
+            .orElseThrow(InterviewQuestionNotFoundException::new);
+        return ResponseEntity.ok(BaseResponse.of(StatusType.OK, view));
+    }
+}
+```
+
+<img width="576" alt="스크린샷 2025-05-21 오후 10 47 13" src="https://github.com/user-attachments/assets/01bdb11d-0d97-4dd2-b535-ff41a465f4e2" />
