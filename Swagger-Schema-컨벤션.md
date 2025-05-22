@@ -3,31 +3,6 @@ API의 Query Parameter, Request Body, Response Body에 사용하는 Enum의 allo
 1. FE와 효율적인 소통을 하고
 2. 오타 혹은 유지보수 누락으로 인한 문서와 Enum의 allowableValues 값의 차이가 발생하는 것을 방지할 수 있습니다.
 
-## Enum
-
-1. `io.swagger.v3.oas.annotations.media.Schema` 어노테이션을 사용
-2. `description, example, type` 정의
-
-```java
-// 예시
-@Schema(
-    description = "인터뷰 질문 카테고리",
-    example = "PERSONAL",
-    type = "string"
-)
-public enum InterviewCategory {
-    PERSONAL("나"),
-    SOCIAL("관계"),
-    ROMANTIC("연애");
-
-    private String description;
-
-    InterviewCategory(String description) {
-        this.description = description;
-    }
-}
-```
-
 ## Request Body
 
 1. `Request record`에서 enum을 string으로 받는 경우
