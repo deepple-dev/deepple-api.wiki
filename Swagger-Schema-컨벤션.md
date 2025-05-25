@@ -13,7 +13,7 @@ API의 Query Parameter, Request Body, Response Body에 사용하는 Enum의 allo
 // 예시
 public record InterviewQuestionSaveRequest(
     @Schema(implementation = InterviewCategory.class)
-    @NotBlank(message = "인터뷰 질문 카테고리는 필수입니다.")
+    @Validated @NotBlank(message = "인터뷰 질문 카테고리는 필수입니다.")
     String category
 ) {
 }
