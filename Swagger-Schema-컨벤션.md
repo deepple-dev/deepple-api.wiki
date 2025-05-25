@@ -13,7 +13,7 @@ API의 Query Parameter, Request Body, Response Body에 사용하는 Enum의 allo
 // 예시
 public record InterviewQuestionSaveRequest(
     @Schema(implementation = InterviewCategory.class)
-    @Validated @NotBlank(message = "인터뷰 질문 카테고리는 필수입니다.")
+    @NotBlank(message = "인터뷰 질문 카테고리는 필수입니다.")
     String category
 ) {
 }
@@ -65,7 +65,7 @@ public record InterviewQuestionSearchCondition(
 
     @GetMapping
     public ResponseEntity<BaseResponse<List<InterviewQuestionView>>> getQuestionAllByCategory(
-        @ModelAttribute InterviewQuestionSearchCondition interviewQuestionSearchCondition,
+        @Valid @ModelAttribute InterviewQuestionSearchCondition interviewQuestionSearchCondition,
         @AuthPrincipal AuthContext authContext
     ) {
         List<InterviewQuestionView> views = interviewQuestionQueryRepository.findAllQuestionByCategoryWithMemberId(
