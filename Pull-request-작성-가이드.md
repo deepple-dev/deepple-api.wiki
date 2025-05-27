@@ -3,3 +3,4 @@
 3. `Assignees`와 `Labels`를 선택하고 pull request를 생성한 뒤, `Development` 섹션에서 관련 이슈를 연결하세요.
 4. CodeRabbit 리뷰를 확인하여 필요한 부분을 반영하세요.
 5. 반영이 완료되면 `Reviewers`에 팀원 전원을 태그하세요.
+6. 팀원 전원이 `Approve`하면 `Squash and merge`으로 머지하세요. 
