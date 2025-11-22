@@ -10,9 +10,13 @@
 
 <br>
 
-## 환경 설정 및 코딩 컨벤션
+## 개발 환경 설정
 - [IntelliJ 설정](IntelliJ-설정)
 - [.env]()
+
+<br>
+
+## 코딩 컨벤션
 - [Java style guide](Java-style-guide)
 - [Swagger Schema 컨벤션](Swagger-Schema-컨벤션)
 
