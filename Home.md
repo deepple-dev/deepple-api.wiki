@@ -6,7 +6,8 @@
 
 ## 시스템 아키텍처 및 인프라
 - [시스템 아키텍처](시스템-아키텍처)
-- [CI/CD](CI/CD)
+- [Continuous Inegration](Continuous-Inegration)
+- [Continuous Deployment](Continuous-Deployment)
 
 <br>
 
