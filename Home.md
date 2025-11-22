@@ -2,10 +2,10 @@
 
 ## 기술 문서
 - [시스템 아키텍처](시스템-아키텍처)
+- [운영 서버 AWS 세팅](운영-서버-AWS-세팅)
+- [소프트웨어 아키텍처](소프트웨어-아키텍처)
 - [Continuous Integration](Continuous-Integration)
 - [Continuous Deployment](Continuous-Deployment)
-- [소프트웨어 아키텍처](소프트웨어-아키텍처)
-- [운영 서버 AWS 세팅](운영-서버-AWS-세팅)
 - [Resilience 적용 가이드](Resilience-적용-가이드)
 
 <br>
