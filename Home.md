@@ -20,5 +20,5 @@
 <br>
 
 ## 협업
-- [이슈 생성 및 관리 가이드](이슈-생성-및-관리-가이드)
-- [Pull request 작성 가이드](Pull-request-작성-가이드)
+- [이슈 가이드](이슈-가이드)
+- [Pull Request 가이드](Pull-Request-가이드)
