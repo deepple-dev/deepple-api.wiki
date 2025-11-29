@@ -1,4 +1,4 @@
-## 기술 문서
+## 기술
 - [시스템 아키텍처](시스템-아키텍처)
 - [운영 서버 AWS 세팅](운영-서버-AWS-세팅)
 - [소프트웨어 아키텍처](소프트웨어-아키텍처)
@@ -7,13 +7,13 @@
 
 <br>
 
-## 개발 환경 설정
+## 환경 설정
 - [IntelliJ 설정](IntelliJ-설정)
 - [.env]()
 
 <br>
 
-## 코딩 컨벤션
+## 컨벤션
 - [Java Style Guide](Java-Style-Guide)
 - [Swagger Schema 컨벤션](Swagger-Schema-컨벤션)
 
