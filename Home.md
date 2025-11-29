@@ -14,7 +14,7 @@
 <br>
 
 ## 코딩 컨벤션
-- [Java style guide](Java-style-guide)
+- [Java Style Guide](Java-Style-Guide)
 - [Swagger Schema 컨벤션](Swagger-Schema-컨벤션)
 
 <br>
