@@ -41,11 +41,11 @@
 
 ### 실행 내용
 
-1. **Gradle Wrapper 검증** - 공급망 공격 방지
-2. **테스트 실행** - `./gradlew test`
-3. **테스트 결과 PR 코멘트** - PR인 경우 결과를 코멘트로 표시
-4. **테스트 리포트 업로드** - 실패 시 리포트를 artifact로 저장
-5. **의존성 그래프 제출** - main 브랜치 PR인 경우 (Dependabot 연동)
+1. **Gradle Wrapper 검증**: 공급망 공격 방지
+2. **테스트 실행**: `./gradlew test`
+3. **테스트 결과 PR 코멘트**: PR인 경우 결과를 코멘트로 표시
+4. **테스트 리포트 업로드**: 실패 시 리포트를 artifact로 저장
+5. **의존성 그래프 제출**: main 브랜치 PR인 경우 
 
 ### paths-ignore
 
@@ -67,9 +67,9 @@
 
 ### 실행 내용
 
-1. **AWS 인증** - OIDC를 통한 역할 수임
+1. **AWS 인증**: OIDC를 통한 역할 수임
 2. **ECR 로그인**
-3. **시크릿 파일 생성** - Firebase, Apple 인증서
+3. **시크릿 파일 생성**: Firebase, Apple 인증서
 4. **Docker 이미지 빌드 & 푸시**
    - 태그: `dev-{commit_sha}`, `dev-latest`
 5. **EC2 배포 (SSM)**
@@ -80,7 +80,7 @@
 
 ```
 1. 새 컨테이너 시작 (비활성 슬롯)
-2. Health Check (최대 100회 × 3초)
+2. Health Check
 3. nginx proxy_pass 전환
 4. 기존 컨테이너 제거
 ```
@@ -115,9 +115,9 @@ Health Check 실패 시 자동 롤백:
 
 ### 실행 내용
 
-1. **AWS 인증** - OIDC를 통한 역할 수임
+1. **AWS 인증**: OIDC를 통한 역할 수임
 2. **ECR 로그인**
-3. **시크릿 파일 생성** - Firebase, Apple 인증서
+3. **시크릿 파일 생성**: Firebase, Apple 인증서
 4. **Docker 이미지 빌드 & 푸시**
    - 태그: `prod-{commit_sha}`, `prod-latest`
 5. **ECS 배포**
@@ -191,41 +191,3 @@ Multi-stage 빌드:
 | Development | `dev-latest` | 최신 개발 버전 |
 | Production | `prod-{sha}` | `prod-abc1234` |
 | Production | `prod-latest` | 최신 운영 버전 |
-
-<br>
-
-## 트러블슈팅
-
-### CI 실패
-
-1. **테스트 실패**
-   - Actions에서 테스트 결과 확인
-   - 실패 시 `test-reports` artifact 다운로드
-
-2. **Gradle Wrapper 검증 실패**
-   - `gradle/wrapper/gradle-wrapper.jar` 파일 확인
-   - 공식 Gradle에서 다시 다운로드
-
-### CD-dev 실패
-
-1. **이미지 빌드 실패**
-   - Dockerfile 문법 확인
-   - 시크릿 파일 경로 확인
-
-2. **Health Check 실패**
-   - EC2에서 컨테이너 로그 확인: `docker logs deepple-api-{blue|green}`
-   - 애플리케이션 시작 오류 확인
-
-3. **SSM 명령 실패**
-   - EC2 IAM 역할에 SSM 권한 확인
-   - SSM Agent 상태 확인
-
-### CD-prod 실패
-
-1. **ECS 배포 실패**
-   - ECS 콘솔에서 Task 상태 확인
-   - CloudWatch Logs에서 컨테이너 로그 확인
-
-2. **Service Stability 실패**
-   - ALB Target Group Health Check 확인
-   - Task Definition의 포트/환경변수 확인
