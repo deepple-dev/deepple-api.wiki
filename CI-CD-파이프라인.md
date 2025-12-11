@@ -136,44 +136,14 @@ ECS에서 자동 롤백:
 
 ## 환경 변수 설정
 
-### GitHub Environments
+GitHub Environments(`development`, `production`)별로 Secrets와 Variables를 관리합니다.
 
-| Environment | 용도 |
-|-------------|------|
-| `development` | 개발 서버 배포 |
-| `production` | 운영 서버 배포 |
+- **Secrets**: 민감 정보 (AWS 역할, 인증서, 환경변수 파일 등)
+- **Variables**: 설정값 (리전, 포트, 클러스터명 등)
 
-### Secrets (Environment별)
+용도에 맞게 추가하거나 제거해서 사용하면 됩니다.
 
-| 이름 | 설명 |
-|------|------|
-| `AWS_ROLE_ARN` | AWS OIDC 역할 ARN |
-| `EC2_INSTANCE_ID` | EC2 인스턴스 ID (dev만) |
-| `ENV` | .env 파일 내용 |
-| `FIREBASE_JSON` | Firebase 서비스 계정 (base64) |
-
-### Secrets (Repository 공통)
-
-| 이름 | 설명 |
-|------|------|
-| `APPLE_ROOT_CA_G2` | Apple 인증서 (base64) |
-| `APPLE_ROOT_CA_G3` | Apple 인증서 (base64) |
-
-### Variables (Environment별)
-
-| 이름 | 예시 (dev) | 예시 (prod) |
-|------|------------|-------------|
-| `AWS_REGION` | ap-northeast-2 | ap-northeast-2 |
-| `ECR_REPOSITORY` | deepple | deepple |
-| `CONTAINER_NAME` | deepple-api | deepple-api |
-| `BLUE_PORT` | 8081 | - |
-| `GREEN_PORT` | 8082 | - |
-| `HEALTH_CHECK_MAX_RETRIES` | 100 | - |
-| `HEALTH_CHECK_INTERVAL` | 3 | - |
-| `ECS_CLUSTER` | - | deepple-prod |
-| `ECS_SERVICE` | - | deepple-prod-service-xxx |
-
----
+<br>
 
 ## Docker 이미지
 
