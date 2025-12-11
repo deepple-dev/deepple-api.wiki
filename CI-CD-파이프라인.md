@@ -7,7 +7,7 @@
 | Development | 자동 (develop push) | Blue-Green | EC2 |
 | Production | 수동 (workflow_dispatch) | Rolling Update | ECS |
 
----
+<br>
 
 ## 워크플로우 구조
 ```
@@ -19,7 +19,7 @@
                 ┌───────────────┴───────────────┐
                 ↓                               ↓
 ┌───────────────────────────────┐ ┌───────────────────────────────┐
-│         CD-dev (자동)          │ │        CD-prod (수동)          │
+│         CD-dev (자동)         │ │        CD-prod (수동)          │
 ├───────────────────────────────┤ ├───────────────────────────────┤
 │                               │ │                               │
 │  • develop push               │ │  • workflow_dispatch          │
@@ -30,6 +30,7 @@
 └───────────────────────────────┘ └───────────────────────────────┘
 ```
 
+<br>
 
 ## CI (Continuous Integration)
 
@@ -55,7 +56,7 @@
 - `LICENSE`
 - `.env.example`
 
----
+<br>
 
 ## CD - Development
 
@@ -90,7 +91,7 @@ Health Check 실패 시 자동 롤백:
 - 새 컨테이너 제거
 - 기존 컨테이너 유지 (무중단)
 
----
+<br>
 
 ## CD - Production
 
@@ -131,7 +132,7 @@ ECS에서 자동 롤백:
 - 새 Task가 unhealthy면 이전 Task 유지
 - 수동 롤백: 이전 커밋 SHA로 다시 배포
 
----
+<br>
 
 ## 환경 변수 설정
 
@@ -191,7 +192,7 @@ Multi-stage 빌드:
 | Production | `prod-{sha}` | `prod-abc1234` |
 | Production | `prod-latest` | 최신 운영 버전 |
 
----
+<br>
 
 ## 트러블슈팅
 
