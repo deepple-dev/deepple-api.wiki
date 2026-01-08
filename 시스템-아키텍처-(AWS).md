@@ -33,10 +33,9 @@ Deepple 프로젝트의 AWS 인프라 구성입니다.
 | 구분 | 리소스 | 설명 |
 | --- | --- | --- |
 | VPC | deepple-prod-vpc | Production 전용 네트워크 |
-| Public Subnet | 2개 (2a, 2b) | ALB, NAT Gateway, Bastion Host |
+| Public Subnet | 2개 (2a, 2b) | ALB, NAT Instance, Bastion Host |
 | Private Subnet | 2개 (2a, 2b) | ECS, RDS, ElastiCache |
-| NAT Gateway | deepple-prod-nat | Private → 외부 아웃바운드 트래픽 |
-| VPC Endpoint | deepple-prod-vpce-s3 | S3 직접 연결 (비용 절감) |
+| VPC Endpoint | deepple-prod-vpce-s3 | S3 등 직접 연결 (비용 절감) |
 
 #### 왜 Multi-AZ인가?
 
@@ -51,7 +50,6 @@ Deepple 프로젝트의 AWS 인프라 구성입니다.
 애플리케이션에서 S3 접근이 빈번하게 발생합니다.
 
 - AWS 내부 네트워크를 통해 트래픽 전달
-- NAT Gateway 데이터 처리 비용 절감
 - 더 낮은 지연시간 확보
 
 &nbsp;
